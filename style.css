@@ -1,0 +1,10 @@
+/* BEFORE — readable, larger file */
+.card {
+    margin: 16px;
+    padding: 12px;
+    border-radius: 8px;
+}
+ 
+/* AFTER — minified, smaller download */
+.card{margin:16px;padding:12px;border-radius:8px}
+
